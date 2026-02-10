@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up - Y</title>
+    <link rel="stylesheet" href="/static/css/style-signup.css">
+</head>
+<body>
+<div class="main-content">
+    <h2>Sign Up for Y</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button class="btn-signup" type="submit">Sign Up</button>
+    </form>
+    <p class="login-text"><a href="{% url 'login' %}">Login</a></p>
+
+
+    <p class="butt">
+        <button class="btn-back"><a href="{% url 'index' %}">Back</a></button>
+    </p>
+    
+</div>
+</body>
+</html>

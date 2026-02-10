@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Y</title>
+    <link rel="stylesheet" href="/static/css/style-index.css">
+    <script src="/static/js/main.js"></script>
+</head>
+<body>
+{% if user.is_authenticated %}
+    {% url 'home' %}
+{% else %}
+<div class="main-container">
+
+    <div class="left">
+        <h1 id="welcome-text">Welcome to Y</h1>
+        <button class="look-around1">
+            <a href="{% url 'read_only' %}" class="look-around">I will look around</a>
+        </button>
+    </div>
+
+
+    <div class="right">
+        <div class="login-but">
+            <form method="POST" action="{% url 'login' %}">
+                {% csrf_token %}
+                <button class="btn-login" type="submit">Login</button>
+            </form>
+        </div>
+        <div class="signup-but">
+            <form method="POST" action="{% url 'signup' %}">
+                {% csrf_token %}
+                <button class="btn-signup" type="submit">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+</div>
+
+{% endif %}
+</body>
+</html>

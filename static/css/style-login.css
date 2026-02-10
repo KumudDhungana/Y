@@ -1,0 +1,77 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #474343;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.main-content {
+    width: 400px;
+    padding: 30px;
+    background: #fafafa;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+    background: rgb(12, 12, 12);
+    color: rgb(252, 248, 248);
+    font-size: 16px;
+}
+.btn-login:hover {
+    background: rgb(0, 0, 0);
+}
+
+p {
+    text-align: center;
+    margin-top: 15px;
+}
+a{
+    
+    color: rgb(0, 0, 0);
+}
+
+form input[type="text"],
+form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    
+}
+
+
+.errorlist {
+    display: none;
+}
+.btn-back {
+    margin-top: 20px;
+    padding: 8px 14px;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+    background: rgb(230, 131, 114);
+    color: black;
+    justify-self: space-evenly;
+}
+a{
+    text-align: center;
+    text-decoration: none;
+    color: black;
+}
+.butt{
+    justify-content: space-evenly;
+}

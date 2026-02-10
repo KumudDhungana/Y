@@ -1,0 +1,109 @@
+body{
+    margin:0;
+}
+
+.main-container {
+    display: flex; 
+    height: 100vh; 
+}
+
+/* left side css */
+.left {
+    background: #000;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    gap: 20px;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.look-around1{
+    padding: 20px 70px;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+    background: #6949b4;
+    color: white;
+}
+
+
+.look-around1:hover{
+    background: #1da1f2
+}
+
+.look-around{
+    text-decoration: none;
+    color: white;
+}
+
+
+/* for text on left side */
+#welcome-text{
+    font-size: 100px;
+    font-weight: bold;
+    margin-bottom: 20px;
+
+}
+.right {
+    background: #36363607;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    gap: 20px;
+    padding: 40px;
+    box-sizing: border-box;
+}
+/* container containing the button */
+.login-but{
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    margin: 10px;
+    box-sizing: border-box;
+    box-shadow: #000;
+    border-color: #000;
+    border-width: 10px;
+
+}
+
+/* login button */
+.btn-login{
+    padding: 10px 80px;
+    
+    cursor: pointer;
+    border-radius: 20px;
+    background: #0f0f0f;
+    color: white;
+    font-size: 30px;
+    box-sizing: border-box;
+    
+}
+/* container containing the sign in button */
+.signup-but{
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+
+/* sign in button */
+.btn-signup{
+    padding: 10px 80px;
+    
+    cursor: pointer;
+    border-radius: 20px;
+    background: #dae0e4;
+    color: black;
+    align-self: center;
+    border: solid 3px #000;
+    box-sizing: border-box;
+    font-size: 30px;
+    
+}

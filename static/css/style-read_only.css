@@ -1,0 +1,88 @@
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0; 
+    width: 8%; 
+    height: 100vh; 
+    background: #000;
+    color: white;
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 50px;
+}
+
+.logo a{
+    text-decoration: none;
+    cursor: pointer;
+    color: white;
+}
+.btn_back {
+    padding: 8px 14px;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+    background: rgb(238, 237, 218);
+    color: black;
+}
+
+
+.btn_back a {
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+}
+
+
+.main-content {
+    margin-left: 8%;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.post-card {
+    background: #f2f2f2;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.post-card p{
+    align-content: center;
+}
+
+.center-text {
+    text-align: center;
+    font-style: italic;
+    font-size: 30px;
+}
+b{
+    font-size: 30px;
+    font-weight: bold;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.user-date{
+    display: flex;
+    justify-content: space-between;
+}
+small{
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    font-style: italic;
+}
